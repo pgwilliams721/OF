@@ -1,0 +1,7 @@
+pandas
+numpy
+vectorbt
+python-dotenv
+pyarrow
+# Optional, but good for type checking if you use mypy or similar
+typing_extensions
